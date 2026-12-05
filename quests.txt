@@ -1,0 +1,455 @@
+SIDEQUEST — CURATED QUEST STARTER LIBRARY
+300 individually phrased quests | 30 categories | 10 per category
+Clear, observable prompts with evidence routing and provisional XP.
+==============================================================================
+
+##############################################################################
+CATEGORY: COLOUR HUNTS
+10 QUESTS
+##############################################################################
+01. [Rare | 40 XP] Find a blue object with three distinct shades visible. [Evidence: photo]
+02. [Common | 10 XP] Photograph a pink detail against a green background. [Evidence: photo]
+03. [Uncommon | 20 XP] Find something naturally yellow in an unexpected place. [Evidence: photo]
+04. [Uncommon | 20 XP] Capture a red object reflected in glass or water. [Evidence: photo]
+05. [Uncommon | 20 XP] Find two objects that are almost the same colour but not quite. [Evidence: photo]
+06. [Common | 10 XP] Photograph a small patch of colour surrounded by neutrals. [Evidence: photo]
+07. [Common | 10 XP] Find a gradient that shifts from one colour to another. [Evidence: photo]
+08. [Common | 10 XP] Capture a colourful object in direct sunlight. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a faded colour beside a bright version of the same colour. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph an object whose colour changes in shadow. [Evidence: photo]
+
+##############################################################################
+CATEGORY: SHAPE HUNTS
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find a perfect circle in an everyday object. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a triangle formed by three separate objects. [Evidence: photo]
+03. [Common | 10 XP] Find a spiral in nature or in a designed object. [Evidence: photo]
+04. [Common | 10 XP] Capture a rectangle inside another rectangle. [Evidence: photo]
+05. [Common | 10 XP] Find a heart shape that was not deliberately made as a heart. [Evidence: photo]
+06. [Uncommon | 20 XP] Photograph a zigzag line in an unexpected place. [Evidence: photo]
+07. [Uncommon | 20 XP] Find three circles of different sizes in one scene. [Evidence: photo]
+08. [Common | 10 XP] Capture a curved line crossing a straight line. [Evidence: photo]
+09. [Common | 10 XP] Find a hexagon in a built or natural environment. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph a shape created by the gap between two objects. [Evidence: photo]
+
+##############################################################################
+CATEGORY: FOOD HUNTS
+10 QUESTS
+##############################################################################
+01. [Rare | 40 XP] Photograph a piece of fruit with an unusually uneven shape. [Evidence: photo]
+02. [Rare | 40 XP] Find a food item with at least three visible layers. [Evidence: photo]
+03. [Rare | 40 XP] Capture a drink with two clearly separated colours. [Evidence: photo]
+04. [Uncommon | 20 XP] Photograph a pastry with a crisp, visible pattern. [Evidence: photo]
+05. [Common | 10 XP] Find a naturally occurring spiral in a cut fruit or vegetable. [Evidence: photo]
+06. [Uncommon | 20 XP] Capture a tiny garnish beside a much larger dish. [Evidence: photo]
+07. [Uncommon | 20 XP] Photograph a food package with an old-fashioned design. [Evidence: photo]
+08. [Rare | 40 XP] Find two foods with contrasting textures on the same plate. [Evidence: photo]
+09. [Common | 10 XP] Capture condensation on a cold drink. [Evidence: photo]
+10. [Common | 10 XP] Photograph a neatly arranged row of small food items. [Evidence: photo]
+
+##############################################################################
+CATEGORY: CAT CHRONICLES
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Photograph a cat resting in a patch of sunlight, from a respectful distance. [Evidence: photo]
+02. [Common | 10 XP] Find a cat looking through a window. [Evidence: photo]
+03. [Common | 10 XP] Capture a cat silhouette against a bright background. [Evidence: photo]
+04. [Common | 10 XP] Photograph a cat curled into a compact sleeping shape. [Evidence: photo]
+05. [Uncommon | 20 XP] Find a cat sitting beside an object much smaller than itself. [Evidence: photo]
+06. [Uncommon | 20 XP] Capture a cat reflected in a window or mirror. [Evidence: photo]
+07. [Common | 10 XP] Photograph a cat stretching, without approaching or disturbing it. [Evidence: photo]
+08. [Common | 10 XP] Find a cat perched on a safe, ordinary surface. [Evidence: photo]
+09. [Uncommon | 20 XP] Capture the shadow of a cat on a wall or floor. [Evidence: photo]
+10. [Common | 10 XP] Photograph a cat observing something outside the frame. [Evidence: photo]
+
+##############################################################################
+CATEGORY: TINY TREASURES
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find an object small enough to rest on your fingertip. [Evidence: photo]
+02. [Common | 10 XP] Photograph a tiny detail that is easy to overlook. [Evidence: photo]
+03. [Common | 10 XP] Find a miniature version of an everyday object. [Evidence: photo]
+04. [Uncommon | 20 XP] Capture a very small object beside something enormous. [Evidence: photo]
+05. [Common | 10 XP] Find a tiny repeated pattern on an ordinary item. [Evidence: photo]
+06. [Common | 10 XP] Photograph a miniature handmade decoration. [Evidence: photo]
+07. [Uncommon | 20 XP] Find a small object with surprisingly intricate lettering. [Evidence: photo]
+08. [Common | 10 XP] Capture a tiny natural detail, such as a seed or bud. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a small item tucked into an unexpected corner. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph a tiny object casting a long shadow. [Evidence: photo]
+
+##############################################################################
+CATEGORY: TEXTURE HUNTER
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a surface that looks rough beside one that looks smooth. [Evidence: photo]
+02. [Common | 10 XP] Photograph a close-up of woven fibres. [Evidence: photo]
+03. [Uncommon | 20 XP] Find a glossy surface with a sharp highlight. [Evidence: photo]
+04. [Common | 10 XP] Capture the grain of an unfinished piece of wood. [Evidence: photo]
+05. [Common | 10 XP] Find peeling paint that reveals an older colour beneath. [Evidence: photo]
+06. [Common | 10 XP] Photograph a surface covered in tiny raised bumps. [Evidence: photo]
+07. [Uncommon | 20 XP] Find a soft-looking texture beside a hard material. [Evidence: photo]
+08. [Common | 10 XP] Capture ripples or wrinkles in fabric. [Evidence: photo]
+09. [Common | 10 XP] Find a naturally patterned stone or pebble. [Evidence: photo]
+10. [Common | 10 XP] Photograph a material that changes texture where it has been repaired. [Evidence: photo]
+
+##############################################################################
+CATEGORY: OBJECT ODDITIES
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a household object with an unexpectedly specific design. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph an object with more buttons or controls than you expected. [Evidence: photo]
+03. [Common | 10 XP] Find an everyday item that resembles a completely different object. [Evidence: photo]
+04. [Rare | 40 XP] Capture an object with an unusually shaped handle. [Evidence: photo]
+05. [Common | 10 XP] Find a tool designed for a task that is not immediately obvious. [Evidence: photo]
+06. [Uncommon | 20 XP] Photograph an object with a surprisingly elaborate label. [Evidence: photo]
+07. [Uncommon | 20 XP] Find two unrelated objects that look like a matching set. [Evidence: photo]
+08. [Common | 10 XP] Capture an object whose parts seem unnecessarily complicated. [Evidence: photo]
+09. [Common | 10 XP] Find an ordinary object in a place where it does not usually belong. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph an object with an unusual combination of materials. [Evidence: photo]
+
+##############################################################################
+CATEGORY: BOTANICAL EXPLORER
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a leaf with clearly visible veins. [Evidence: photo]
+02. [Common | 10 XP] Photograph a plant growing from a crack in a wall or pavement. [Evidence: photo]
+03. [Uncommon | 20 XP] Find a flower with an unusual number or arrangement of petals. [Evidence: photo]
+04. [Uncommon | 20 XP] Capture a leaf with droplets of water on its surface. [Evidence: photo]
+05. [Rare | 40 XP] Find two leaves with noticeably different edges. [Evidence: photo]
+06. [Common | 10 XP] Photograph a curling or unfurling new leaf. [Evidence: photo]
+07. [Common | 10 XP] Find a plant growing in a container not designed as a plant pot. [Evidence: photo]
+08. [Uncommon | 20 XP] Capture the shadow of a leaf against a wall. [Evidence: photo]
+09. [Common | 10 XP] Find a seed pod, seed head or dried flower. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph a plant showing two or more shades of green. [Evidence: photo]
+
+##############################################################################
+CATEGORY: SKY WATCHER
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Photograph a cloud with a clearly defined edge. [Evidence: photo]
+02. [Uncommon | 20 XP] Find two different cloud textures in the same patch of sky. [Evidence: photo]
+03. [Common | 10 XP] Capture the sky framed by a doorway, arch or window. [Evidence: photo]
+04. [Uncommon | 20 XP] Photograph a cloud reflected in a puddle or glass surface. [Evidence: photo]
+05. [Common | 10 XP] Find a small bird-shaped silhouette only if one appears naturally in the scene. [Evidence: photo]
+06. [Common | 10 XP] Capture a bright patch of sky between dark clouds. [Evidence: photo]
+07. [Common | 10 XP] Photograph the colour gradient near sunrise or sunset. [Evidence: photo]
+08. [Uncommon | 20 XP] Find a cloud casting a visible shadow on another cloud or surface. [Evidence: photo]
+09. [Common | 10 XP] Capture a thin cloud crossing a larger cloud formation. [Evidence: photo]
+10. [Common | 10 XP] Photograph the sky through the branches of a tree. [Evidence: photo]
+
+##############################################################################
+CATEGORY: REFLECTION HUNTS
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a reflection that makes a familiar place look unfamiliar. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a building reflected in a puddle. [Evidence: photo]
+03. [Uncommon | 20 XP] Capture your surroundings reflected in a shop window without including identifiable people. [Evidence: photo]
+04. [Common | 10 XP] Find an object doubled by a mirror or polished surface. [Evidence: photo]
+05. [Uncommon | 20 XP] Photograph a reflection that is broken by ripples. [Evidence: photo]
+06. [Uncommon | 20 XP] Find a reflection inside a curved or rounded surface. [Evidence: photo]
+07. [Uncommon | 20 XP] Capture two different scenes in one reflective pane. [Evidence: photo]
+08. [Uncommon | 20 XP] Photograph a bright colour appearing only in a reflection. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a reflection that creates an almost symmetrical composition. [Evidence: photo]
+10. [Uncommon | 20 XP] Capture a reflection framed by a window edge. [Evidence: photo]
+
+##############################################################################
+CATEGORY: SHADOW HUNTS
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Photograph a long shadow crossing a textured surface. [Evidence: photo]
+02. [Uncommon | 20 XP] Find two shadows that overlap to create a new shape. [Evidence: photo]
+03. [Rare | 40 XP] Capture a shadow with a surprisingly sharp outline. [Evidence: photo]
+04. [Uncommon | 20 XP] Find a shadow that looks much larger than the object casting it. [Evidence: photo]
+05. [Common | 10 XP] Photograph a row of shadows created by repeated objects. [Evidence: photo]
+06. [Uncommon | 20 XP] Capture a shadow falling across a bright patch of colour. [Evidence: photo]
+07. [Uncommon | 20 XP] Find a shadow that appears to bend around an edge. [Evidence: photo]
+08. [Uncommon | 20 XP] Photograph a plant shadow on a plain wall. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a shadow that creates a triangle or circle. [Evidence: photo]
+10. [Uncommon | 20 XP] Capture an object and its shadow in the same frame. [Evidence: photo]
+
+##############################################################################
+CATEGORY: VINTAGE FINDS
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find an old sign with faded lettering. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a well-worn object with visible patina. [Evidence: photo]
+03. [Uncommon | 20 XP] Find packaging with a distinctly retro design. [Evidence: photo]
+04. [Common | 10 XP] Capture an old-fashioned typeface on a sign or label. [Evidence: photo]
+05. [Common | 10 XP] Find a repaired object where the repair is visible. [Evidence: photo]
+06. [Common | 10 XP] Photograph a vintage-style pattern on fabric or tile. [Evidence: photo]
+07. [Uncommon | 20 XP] Find an old key, lock or hinge with visible wear. [Evidence: photo]
+08. [Common | 10 XP] Capture a dated-looking appliance or household item. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a sign with chipped paint but readable text. [Evidence: photo]
+10. [Common | 10 XP] Photograph an object whose design looks from another decade. [Evidence: photo]
+
+##############################################################################
+CATEGORY: ARCHITECTURE
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find an arched doorway or window. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a staircase with a repeating geometric pattern. [Evidence: photo]
+03. [Uncommon | 20 XP] Find a building facade with strong symmetry. [Evidence: photo]
+04. [Common | 10 XP] Capture a decorative detail above a doorway. [Evidence: photo]
+05. [Common | 10 XP] Find a narrow passage framed by repeating lines. [Evidence: photo]
+06. [Uncommon | 20 XP] Photograph a balcony with an unusual railing pattern. [Evidence: photo]
+07. [Uncommon | 20 XP] Find a building corner where two different materials meet. [Evidence: photo]
+08. [Uncommon | 20 XP] Capture a row of windows with one visible difference. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a shadow cast by an architectural feature. [Evidence: photo]
+10. [Common | 10 XP] Photograph a doorway framed by plants. [Evidence: photo]
+
+##############################################################################
+CATEGORY: STATIONERY
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a pencil that has been sharpened unusually short. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a notebook with an interesting page edge. [Evidence: photo]
+03. [Common | 10 XP] Capture a neat row of coloured pencils. [Evidence: photo]
+04. [Uncommon | 20 XP] Find handwriting beside a printed typeface. [Evidence: photo]
+05. [Uncommon | 20 XP] Photograph a paper clip holding something unexpected. [Evidence: photo]
+06. [Uncommon | 20 XP] Find a pen with a visible scratch or worn detail. [Evidence: photo]
+07. [Uncommon | 20 XP] Capture a stack of paper with several different edge colours. [Evidence: photo]
+08. [Uncommon | 20 XP] Find a ruler beside an object that is not stationery. [Evidence: photo]
+09. [Common | 10 XP] Photograph a tiny drawing in the margin of a page. [Evidence: photo]
+10. [Uncommon | 20 XP] Find a stationery item with a repeating printed pattern. [Evidence: photo]
+
+##############################################################################
+CATEGORY: GEOMETRY
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a symmetrical arrangement with one element out of place. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph at least four repeating shapes in a row. [Evidence: photo]
+03. [Common | 10 XP] Find parallel lines that appear to meet in the distance. [Evidence: photo]
+04. [Common | 10 XP] Capture a grid pattern interrupted by one irregular detail. [Evidence: photo]
+05. [Common | 10 XP] Find a circle divided into visible sections. [Evidence: photo]
+06. [Common | 10 XP] Photograph a spiral made from repeated elements. [Evidence: photo]
+07. [Common | 10 XP] Find a repeating pattern that changes scale. [Evidence: photo]
+08. [Common | 10 XP] Capture a strong diagonal line crossing a horizontal one. [Evidence: photo]
+09. [Common | 10 XP] Find a geometric pattern formed by floor tiles. [Evidence: photo]
+10. [Common | 10 XP] Photograph a near-perfect symmetry in an everyday scene. [Evidence: photo]
+
+##############################################################################
+CATEGORY: SOUND QUESTS
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Record a bell ringing once, with the sound clearly audible. [Evidence: audio]
+02. [Common | 10 XP] Capture the rhythm of footsteps passing by, without recording identifiable conversation. [Evidence: audio]
+03. [Common | 10 XP] Record leaves rustling in a breeze. [Evidence: audio]
+04. [Common | 10 XP] Find and record a ticking sound in a quiet setting. [Evidence: audio]
+05. [Common | 10 XP] Record water dripping at a steady pace. [Evidence: audio]
+06. [Common | 10 XP] Capture the sound of a door or gate opening and closing. [Evidence: audio]
+07. [Common | 10 XP] Record a short sequence of bird calls from a respectful distance. [Evidence: audio]
+08. [Common | 10 XP] Find a mechanical object making a repeating sound. [Evidence: audio]
+09. [Common | 10 XP] Record a brief echo in a safe, permitted space. [Evidence: audio]
+10. [Common | 10 XP] Capture the sound of paper being folded or turned. [Evidence: audio]
+
+##############################################################################
+CATEGORY: NOSTALGIA
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find packaging that reminds you of an older design era. [Evidence: photo + optional user confirmation]
+02. [Uncommon | 20 XP] Photograph a toy with visible signs of use. [Evidence: photo + optional user confirmation]
+03. [Uncommon | 20 XP] Find a familiar household object with an outdated design. [Evidence: photo + optional user confirmation]
+04. [Common | 10 XP] Capture an old-style sweet wrapper or snack packet. [Evidence: photo + optional user confirmation]
+05. [Uncommon | 20 XP] Find a printed photograph frame or album with a vintage look. [Evidence: photo + optional user confirmation]
+06. [Common | 10 XP] Photograph a game or play item from an earlier generation. [Evidence: photo + optional user confirmation]
+07. [Uncommon | 20 XP] Find an old label with a typeface you rarely see now. [Evidence: photo + optional user confirmation]
+08. [Uncommon | 20 XP] Capture a well-used object that you personally associate with a memory. [Evidence: photo + optional user confirmation]
+09. [Common | 10 XP] Find a retro colour combination on a modern object. [Evidence: photo + optional user confirmation]
+10. [Common | 10 XP] Photograph an object that has clearly been kept for years. [Evidence: photo + optional user confirmation]
+
+##############################################################################
+CATEGORY: MATERIAL HUNTS
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find wood with clearly visible grain. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a metal surface with brushed or scratched lines. [Evidence: photo]
+03. [Uncommon | 20 XP] Find glass beside a material that is opaque. [Evidence: photo]
+04. [Common | 10 XP] Capture a close-up of woven fabric. [Evidence: photo]
+05. [Uncommon | 20 XP] Find concrete with small stones visible in its surface. [Evidence: photo]
+06. [Uncommon | 20 XP] Photograph a ceramic object with a glazed finish. [Evidence: photo]
+07. [Common | 10 XP] Find paper layered over a different material. [Evidence: photo]
+08. [Uncommon | 20 XP] Capture a rubber surface with a repeating tread pattern. [Evidence: photo]
+09. [Uncommon | 20 XP] Find two materials joined at a visible seam. [Evidence: photo]
+10. [Common | 10 XP] Photograph a material that has changed colour through weathering. [Evidence: photo]
+
+##############################################################################
+CATEGORY: WEATHER WONDERS
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Photograph raindrops clinging to a leaf. [Evidence: photo]
+02. [Common | 10 XP] Find a puddle reflecting a recognisable shape. [Evidence: photo]
+03. [Common | 10 XP] Capture mist or fog softening the outline of a distant object. [Evidence: photo]
+04. [Rare | 40 XP] Photograph a wet pavement with reflected lights or colours. [Evidence: photo]
+05. [Common | 10 XP] Find frost or dew forming a visible pattern. [Evidence: photo]
+06. [Uncommon | 20 XP] Capture a cloud shadow moving across a landscape, if visible. [Evidence: photo]
+07. [Common | 10 XP] Photograph wind moving leaves or fabric. [Evidence: photo]
+08. [Common | 10 XP] Find a raindrop magnifying a tiny detail beneath it. [Evidence: photo]
+09. [Common | 10 XP] Capture sunlight breaking through cloud cover. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph a wet window with droplets at different sizes. [Evidence: photo]
+
+##############################################################################
+CATEGORY: ABSURD FINDS
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find an object with a label that seems far more serious than the object itself. [Evidence: photo]
+02. [Common | 10 XP] Photograph an oddly specific tool or accessory. [Evidence: photo]
+03. [Common | 10 XP] Find an object that looks like a prop from a science-fiction set. [Evidence: photo]
+04. [Common | 10 XP] Capture a comically oversized version of an ordinary item. [Evidence: photo]
+05. [Uncommon | 20 XP] Find two objects that look like they are having a conversation. [Evidence: photo]
+06. [Uncommon | 20 XP] Photograph an object with an unnecessarily elaborate control panel. [Evidence: photo]
+07. [Uncommon | 20 XP] Find a strangely shaped container with no obvious label. [Evidence: photo]
+08. [Uncommon | 20 XP] Capture an everyday object arranged to look unusually important. [Evidence: photo]
+09. [Common | 10 XP] Find a sign whose wording feels unexpectedly dramatic. [Evidence: photo]
+10. [Common | 10 XP] Photograph an object that seems designed for a very niche task. [Evidence: photo]
+
+##############################################################################
+CATEGORY: FAIRY INVENTORY
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a tiny glass bottle with a delicate shape. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a flower that looks miniature beside its leaves. [Evidence: photo]
+03. [Uncommon | 20 XP] Find a small key with an ornate design. [Evidence: photo]
+04. [Common | 10 XP] Capture a seed pod that resembles a tiny vessel. [Evidence: photo]
+05. [Common | 10 XP] Find a translucent object catching coloured light. [Evidence: photo]
+06. [Uncommon | 20 XP] Photograph a delicate metal ornament with fine details. [Evidence: photo]
+07. [Common | 10 XP] Find a small natural object that could pass for a miniature treasure. [Evidence: photo]
+08. [Common | 10 XP] Capture a tiny decorative door, window or arch. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a crystal-like stone with visible facets. [Evidence: photo]
+10. [Common | 10 XP] Photograph a small object framed by moss or greenery. [Evidence: photo]
+
+##############################################################################
+CATEGORY: COLOUR CLASHES
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find pink and green next to each other in one scene. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph orange beside purple. [Evidence: photo]
+03. [Uncommon | 20 XP] Find two colours that strongly contrast on a single object. [Evidence: photo]
+04. [Uncommon | 20 XP] Capture a bright colour beside a muted version of itself. [Evidence: photo]
+05. [Uncommon | 20 XP] Find three bold colours meeting at one edge. [Evidence: photo]
+06. [Uncommon | 20 XP] Photograph an unexpected colour pairing in nature. [Evidence: photo]
+07. [Common | 10 XP] Find a colour combination that appears in both a sign and its surroundings. [Evidence: photo]
+08. [Common | 10 XP] Capture a bright object against a neutral background. [Evidence: photo]
+09. [Common | 10 XP] Find clashing colours that still form a balanced composition. [Evidence: photo]
+10. [Rare | 40 XP] Photograph two adjacent objects with deliberately contrasting colours. [Evidence: photo]
+
+##############################################################################
+CATEGORY: EDIBLE OR NOT
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find a candle shaped like a piece of food. [Evidence: photo]
+02. [Common | 10 XP] Photograph a food-shaped eraser or stationery item. [Evidence: photo]
+03. [Common | 10 XP] Find a realistic-looking toy fruit. [Evidence: photo]
+04. [Common | 10 XP] Capture a soap or bath item shaped like a dessert. [Evidence: photo]
+05. [Common | 10 XP] Find a decorative object that resembles a sweet. [Evidence: photo]
+06. [Common | 10 XP] Photograph a food-shaped container made from a clearly non-food material. [Evidence: photo]
+07. [Common | 10 XP] Find a fake plant or flower that looks surprisingly realistic. [Evidence: photo]
+08. [Uncommon | 20 XP] Capture a realistic-looking food illustration on an unexpected object. [Evidence: photo]
+09. [Common | 10 XP] Find a toy or ornament shaped like a vegetable. [Evidence: photo]
+10. [Common | 10 XP] Photograph an object whose texture resembles a food texture. [Evidence: photo]
+
+##############################################################################
+CATEGORY: EVERYDAY MAGIC
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Photograph an ordinary cup in unusually beautiful light. [Evidence: photo]
+02. [Uncommon | 20 XP] Find a quiet corner with a balanced still-life arrangement. [Evidence: photo]
+03. [Common | 10 XP] Capture sunlight creating a bright shape on a plain surface. [Evidence: photo]
+04. [Common | 10 XP] Find an everyday object framed naturally by its surroundings. [Evidence: photo]
+05. [Uncommon | 20 XP] Photograph a simple arrangement of three unrelated objects. [Evidence: photo]
+06. [Common | 10 XP] Capture a small detail that changes the mood of an ordinary scene. [Evidence: photo]
+07. [Uncommon | 20 XP] Find an ordinary object reflected in a way that feels painterly. [Evidence: photo]
+08. [Uncommon | 20 XP] Photograph a familiar object from an unusual angle. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a naturally pleasing arrangement of light, shadow and shape. [Evidence: photo]
+10. [Common | 10 XP] Capture an ordinary object isolated against a simple background. [Evidence: photo]
+
+##############################################################################
+CATEGORY: OPTICAL ODDITIES
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find curved glass that visibly distorts a straight line. [Evidence: photo]
+02. [Common | 10 XP] Photograph an object that appears doubled by refraction. [Evidence: photo]
+03. [Rare | 40 XP] Capture a reflection that makes two separate objects seem connected. [Evidence: photo]
+04. [Uncommon | 20 XP] Find a perspective that makes a nearby object look unusually large. [Evidence: photo]
+05. [Common | 10 XP] Photograph a transparent object bending light onto a surface. [Evidence: photo]
+06. [Common | 10 XP] Find a pattern that appears to shift when viewed from an angle. [Evidence: photo]
+07. [Uncommon | 20 XP] Capture a curved mirror creating a distorted reflection. [Evidence: photo]
+08. [Uncommon | 20 XP] Find a shadow that creates an optical illusion. [Evidence: photo]
+09. [Common | 10 XP] Photograph overlapping transparent surfaces that create a new shape. [Evidence: photo]
+10. [Common | 10 XP] Capture a scene where foreground and background seem to merge. [Evidence: photo]
+
+##############################################################################
+CATEGORY: COLLECTIBLE DETAILS
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find a maker’s mark stamped or printed on an object. [Evidence: photo]
+02. [Common | 10 XP] Photograph a tiny logo hidden on an everyday item. [Evidence: photo]
+03. [Common | 10 XP] Find a serial number or model label on a non-sensitive object. [Evidence: photo]
+04. [Common | 10 XP] Capture a decorative hallmark on metal or ceramic. [Evidence: photo]
+05. [Common | 10 XP] Find a small signature on a piece of art or craft. [Evidence: photo]
+06. [Rare | 40 XP] Photograph a label with unusually detailed typography. [Evidence: photo]
+07. [Common | 10 XP] Find a tiny emblem on clothing or an accessory. [Evidence: photo]
+08. [Uncommon | 20 XP] Capture a maker’s mark that is partly worn away. [Evidence: photo]
+09. [Common | 10 XP] Find a repeating brand-free decorative symbol. [Evidence: photo]
+10. [Common | 10 XP] Photograph a small manufacturing detail most people would overlook. [Evidence: photo]
+
+##############################################################################
+CATEGORY: MUSICAL OBJECTS
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find an instrument with visible strings. [Evidence: photo]
+02. [Common | 10 XP] Photograph the keys of a musical instrument. [Evidence: photo]
+03. [Uncommon | 20 XP] Find a small bell or chime with an unusual shape. [Evidence: photo]
+04. [Common | 10 XP] Capture the texture of a drum surface. [Evidence: photo]
+05. [Uncommon | 20 XP] Photograph a record with its grooves visible. [Evidence: photo]
+06. [Common | 10 XP] Find a music box or mechanical musical object. [Evidence: photo]
+07. [Common | 10 XP] Capture a close-up of a guitar bridge or tuning peg. [Evidence: photo]
+08. [Uncommon | 20 XP] Find a musical instrument with visible signs of use. [Evidence: photo]
+09. [Common | 10 XP] Photograph a row of keys, strings or pads on an instrument. [Evidence: photo]
+10. [Common | 10 XP] Find an object used to keep rhythm, such as a metronome. [Evidence: photo]
+
+##############################################################################
+CATEGORY: URBAN NATURE
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find a plant growing from a crack in concrete. [Evidence: photo]
+02. [Common | 10 XP] Photograph moss growing on a wall or stone. [Evidence: photo]
+03. [Uncommon | 20 XP] Find a tree growing beside a built structure. [Evidence: photo]
+04. [Common | 10 XP] Capture a small patch of wildflowers in an urban setting. [Evidence: photo]
+05. [Common | 10 XP] Find a vine climbing a fence or railing. [Evidence: photo]
+06. [Common | 10 XP] Photograph a leaf caught in a drain grille, without touching it. [Evidence: photo]
+07. [Common | 10 XP] Find roots lifting or wrapping around a paved surface. [Evidence: photo]
+08. [Common | 10 XP] Capture a bird nest only from a safe, distant viewpoint. [Evidence: photo]
+09. [Common | 10 XP] Find a plant growing in an unusual container. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph greenery reflected in a city window. [Evidence: photo]
+
+##############################################################################
+CATEGORY: SEASONAL DISCOVERIES
+10 QUESTS
+##############################################################################
+01. [Common | 10 XP] Find a flower that is currently in bloom. [Evidence: photo]
+02. [Common | 10 XP] Photograph seasonal decorations in a public place. [Evidence: photo]
+03. [Common | 10 XP] Capture a seasonal fruit or vegetable at a market. [Evidence: photo]
+04. [Common | 10 XP] Find a tree showing a visible seasonal change. [Evidence: photo]
+05. [Common | 10 XP] Photograph a festive light or lantern display. [Evidence: photo]
+06. [Common | 10 XP] Find a seasonal colour combination in an ordinary scene. [Evidence: photo]
+07. [Common | 10 XP] Capture rain or dew on a plant during a seasonal change. [Evidence: photo]
+08. [Common | 10 XP] Find clothing or accessories that visibly reflect the current season. [Evidence: photo]
+09. [Common | 10 XP] Photograph a seasonal food display. [Evidence: photo]
+10. [Common | 10 XP] Find a seasonal detail that appears only briefly each year. [Evidence: photo]
+
+##############################################################################
+CATEGORY: BUTTON & SWITCH HUNT
+10 QUESTS
+##############################################################################
+01. [Uncommon | 20 XP] Find a button with an unusual shape. [Evidence: photo]
+02. [Uncommon | 20 XP] Photograph a row of switches with different labels. [Evidence: photo]
+03. [Uncommon | 20 XP] Find a button with a tiny symbol printed on it. [Evidence: photo]
+04. [Common | 10 XP] Capture a close-up of a worn or polished button. [Evidence: photo]
+05. [Uncommon | 20 XP] Find a switch plate with an unusual material or finish. [Evidence: photo]
+06. [Common | 10 XP] Photograph a button that is noticeably larger than the others nearby. [Evidence: photo]
+07. [Uncommon | 20 XP] Find a mechanical button with a visible moving part. [Evidence: photo]
+08. [Uncommon | 20 XP] Capture a row of identical buttons with one missing. [Evidence: photo]
+09. [Uncommon | 20 XP] Find a button or switch casting a distinct shadow. [Evidence: photo]
+10. [Uncommon | 20 XP] Photograph a button with a tactile or raised surface. [Evidence: photo]
+
