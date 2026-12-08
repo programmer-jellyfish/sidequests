@@ -38,15 +38,15 @@ function openQuest(id){cur=byId(id);const x=cur;$('#mBody').innerHTML=`<div clas
 function closeModal(){$('#questModal').classList.remove('open')}
 async function finish(v,f){if(f)await tx('readwrite',s=>s.put(f,cur.id));S.done[cur.id]={ts:Date.now(),photo:!!f,v};save();toast(`+${cur.xp} XP`);closeModal();render()}
 async function onFile(f){if(!f||!f.type.startsWith('image/'))return;const st=$('#mStatus');window._f=f;
-if(!S.ml){st.innerHTML='<p><b>Verification is off, so no XP can be awarded.</b> Turn on on-device MobileCLIP2 to check this photo.</p><button class="btn" onclick="enableML().then(()=>S.ml&&onFile(window._f))">Enable verification</button>';return}
+if(!S.ml){st.innerHTML='<p><b>Verification is off, so no XP can be awarded.</b> Turn on on-device MobileCLIP2 to check this photo.</p><button class="btn" onclick="enableML(this).then(()=>S.ml&&onFile(window._f))">Enable verification</button>';return}
 try{st.textContent='Checking on this device…';const r=await verify(f,cur);
 if(r.out==='accepted')return finish('accepted',f);
 st.innerHTML=`<p><b>${r.out==='rejected'?'That does not look like a match.':'Not sure about this one.'}</b> ${r.why}</p>`+(r.out==='uncertain'?'<button class="btn" onclick="finish(\'self-confirmed\',window._f)">Keep it anyway</button> ':'')+'<button class="btn secondary" onclick="$(\'#file\').click()">Try another photo</button>'}
 catch(e){st.textContent='Verification failed: '+e.message+' — nothing was awarded.'}}
 /* ---- MobileCLIP2 (S0) via transformers.js, runs fully in the browser ---- */
 async function loadML(p){if(ML)return ML;const T=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.2/+esm');T.env.allowLocalModels=false;
-const R='plhery/mobileclip2-onnx',P='onnx/s0',o={dtype:'fp32',device:'wasm',subfolder:P,progress_callback:p};
-const load=async(C,f,t)=>{try{return await C.from_pretrained(R,{...o,model_file_name:f})}catch{return await C.from_pretrained(R,{...o,model_file_name:f,config:{model_type:t}})}};
+const R='plhery/mobileclip2-onnx',P='onnx/s0',o={dtype:'fp32',device:'wasm',progress_callback:p};
+const load=async(C,f,t)=>C.from_pretrained(R,{...o,model_file_name:P+'/'+f,config:{model_type:t}});
 const tok=await T.AutoTokenizer.from_pretrained('Xenova/mobileclip_s0');
 const proc=await T.AutoProcessor.from_pretrained(R,{config_file_name:P+'/preprocessor_config.json'});
 const vis=await load(T.CLIPVisionModelWithProjection,'vision_model','clip_vision_model'),txt=await load(T.CLIPTextModelWithProjection,'text_model','clip_text_model');
@@ -65,8 +65,8 @@ const ACC={Common:.45,Uncommon:.55,Rare:.65}[q.rarity]||.55,REJ=.20,rank=p.filte
 const gmax=Math.max(...p.slice(1,6));if(gmax>p[0])out='rejected';
 const w=Object.keys(HUES).find(k=>new RegExp('\\b'+k+'\\b','i').test(q.text));let why=`Match score ${(p[0]*100).toFixed(0)}% (needs ${(ACC*100).toFixed(0)}%, similarity ${cos[0].toFixed(2)}).`;
 if(w&&out!=='rejected'){const s=await colourShare(f,w);if(s<.03){out=out==='accepted'?'uncertain':out;why+=` Little ${w} was detected.`}}return{out,why}}
-async function enableML(){const b=$('#mlBtn');if(S.ml){S.ml=false;save();return render()}
-b.disabled=true;try{await loadML(p=>{if(p.status==='progress')b.textContent='Downloading '+Math.round(p.progress||0)+'%'});S.ml=true;save();toast('MobileCLIP2 ready — works offline now')}catch(e){toast('Model failed to load: '+e.message)}b.disabled=false;b.textContent='Enable / disable on-device verification';render()}
+async function enableML(button=$('#mlBtn')){if(S.ml){S.ml=false;save();return render()}
+if(button)button.disabled=true;try{await loadML(p=>{if(button&&p.status==='progress')button.textContent='Downloading '+Math.round(p.progress||0)+'%'});S.ml=true;save();toast('MobileCLIP2 ready — works offline now')}catch(e){const message='Model failed to load: '+e.message;toast(message);const st=$('#mStatus');if(st)st.textContent=message}finally{if(button){button.disabled=false;button.textContent=button===$('#mlBtn')?'Enable / disable on-device verification':'Enable verification'}render()}}
 async function exportData(){const ph={};for(const id of Object.keys(S.done)){const b=await tx('readonly',s=>s.get(id));if(b)ph[id]=await dataUrl(b)}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({state:S,photos:ph})],{type:'application/json'}));a.download='sidequest-backup.json';a.click();toast('Backup downloaded')}
 async function importData(f){if(!f)return;try{const j=JSON.parse(await f.text());if(!j.state)throw 0;for(const [id,u] of Object.entries(j.photos||{}))await tx('readwrite',s=>s.put(await0(u),id));S=Object.assign(S,j.state);save();applyTheme(S.theme);render();toast('Backup restored')}catch{toast('Not a valid SIDEQUEST backup')}}
 function await0(u){const [h,b]=u.split(','),bin=atob(b),a=new Uint8Array(bin.length);for(let i=0;i<a.length;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:h.match(/:(.*?);/)[1]})}
